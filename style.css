@@ -1,0 +1,86 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#f0f2f5;
+}
+
+/* Navbar */
+nav{
+background:linear-gradient(90deg,#FF9933,#FFFFFF,#138808);
+padding:15px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav ul{
+list-style:none;
+display:flex;
+gap:20px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:#000;
+font-weight:bold;
+}
+
+/* Hero */
+.hero{
+padding:60px;
+text-align:center;
+background:white;
+}
+
+/* Container */
+.container{
+padding:30px;
+}
+
+/* Card */
+.card{
+background:white;
+padding:25px;
+margin:20px auto;
+max-width:850px;
+border-radius:12px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Image */
+.const-img{
+width:100%;
+border-radius:10px;
+}
+
+/* Footer */
+footer{
+background:#138808;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:40px;
+}
+
+/* Contact */
+input, textarea{
+width:90%;
+padding:12px;
+margin:10px;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+button{
+padding:12px 25px;
+background:#FF9933;
+border:none;
+cursor:pointer;
+border-radius:6px;
+font-weight:bold;
+}
